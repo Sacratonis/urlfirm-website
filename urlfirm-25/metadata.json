@@ -1,0 +1,5 @@
+{
+  "name": "URLFIRM",
+  "description": "An AI-powered URL shortener that generates smart aliases and categorizes your links automatically.",
+  "requestFramePermissions": []
+}
